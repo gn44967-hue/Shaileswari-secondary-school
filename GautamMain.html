@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Shree Saileswari Secondary School</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+/* =========================
+   GLOBAL DESIGN
+========================= */
+
+:root {
+    --navy: #071a33;
+    --blue: #123d68;
+    --gold: #d9ad55;
+    --lightgold: #f5d991;
+    --white: #ffffff;
+    --cream: #f7f5ef;
+    --text: #26384d;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', 'Noto Sans Devanagari', sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+button, input {
+    font-family: inherit;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* =========================
+   TOP BAR
+========================= */
+
+.topbar {
+    background: var(--navy);
+    color: var(--lightgold);
+    padding: 9px 5%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+    background: white;
+    padding: 15px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    flex-wrap: wrap;
+    box-shadow: 0 5px 20px #00000012;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo {
+    width: 58px;
+    height: 58px;
+    background: var(--navy);
+    color: var(--lightgold);
+    border: 3px solid var(--gold);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.brand h2 {
+    color: var(--navy);
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+}
+
+.brand p {
+    color: #b58a38;
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+nav a {
+    color: var(--navy);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+.creator {
+    text-align: center;
+    font-size: 11px;
+}
+
+.creator img {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--gold);
+    display: block;
+    margin: auto;
+}
+
+.creator strong {
+    color: var(--navy);
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.gold-btn {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--navy);
+    padding: 13px 24px;
+    border: none;
+    border-radius: 5px;
+    font-weight: 800;
+    font-size: 12px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.gold-btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+.outline-btn {
+    display: inline-block;
+    color: white;
+    border: 1px solid var(--lightgold);
+    padding: 12px 23px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.outline-btn:hover {
+    background: var(--gold);
+    color: var(--navy);
+}
+
+/* =========================
+   HOME HERO
+========================= */
+
+.hero {
+    min-height: 610px;
+    background:
+        linear-gradient(100deg,
+        rgba(4,17,37,.95),
+        rgba(7,35,68,.65)),
+        url("Gpic2.JPEG");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 70px 9%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 750px;
+    animation: appear 1.2s ease;
+}
+
+.hero-label {
+    color: var(--lightgold);
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 6vw, 68px);
+    line-height: 1.2;
+    margin-top: 22px;
+}
+
+.hero h1 span {
+    display: block;
+    color: var(--lightgold);
+}
+
+.nepali {
+    color: var(--lightgold);
+    font-size: 23px;
+    font-weight: 700;
+    margin-top: 15px;
+}
+
+.hero-description {
+    color: #e2e9f1;
+    max-width: 600px;
+    margin: 20px 0;
+    font-size: 14px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.hero-bottom {
+    color: var(--lightgold);
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-top: 65px;
+}
+
+/* =========================
+   STATISTICS
+========================= */
+
+.statistics {
+    background: var(--navy);
+    color: white;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 35px 5%;
+    text-align: center;
+}
+
+.stat span {
+    display: block;
+    color: var(--lightgold);
+    font-size: 34px;
+    font-weight: 800;
+}
+
+.stat p {
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+/* =========================
+   COMMON SECTIONS
+========================= */
+
+.section {
+    padding: 85px 8%;
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.heading span {
+    color: #b68a36;
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.heading h2 {
+    color: var(--navy);
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    margin-top: 10px;
+}
+
+.line {
+    width: 65px;
+    height: 3px;
+    background: var(--gold);
+    margin: 15px auto;
+}
+
+/* =========================
+   ABOUT
+========================= */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.about-photo img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 5px solid white;
+    box-shadow: 12px 12px 0 var(--gold);
+}
+
+.about-text h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    color: var(--navy);
+    margin: 15px 0;
+}
+
+.about-text h2 span {
+    color: #b68a36;
+}
+
+.about-text p {
+    font-size: 14px;
+    color: #64748b;
+    margin: 15px 0;
+}
+
+/* =========================
+   ADMINISTRATION
+========================= */
+
+.administration {
+    background: #edf1f6;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 30px 15px;
+    text-align: center;
+    border-radius: 8px;
+    border-bottom: 4px solid var(--gold);
+    box-shadow: 0 8px 25px #071a3310;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 15px 30px #071a3320;
+}
+
+.card-icon {
+    width: 60px;
+    height: 60px;
+    background: var(--navy);
+    color: var(--lightgold);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 26px;
+    margin: 0 auto 18px;
+}
+
+.card small {
+    color: #b68a36;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.card h3 {
+    color: var(--navy);
+    margin: 12px 0;
+    font-size: 17px;
+    font-family: 'Noto Sans Devanagari', sans-serif;
+}
+
+.card p {
+    color: #8995a3;
+    font-size: 12px;
+}
+
+/* =========================
+   GOALS
+========================= */
+
+.goals {
+    background: var(--navy);
+}
+
+.goals .heading h2 {
+    color: white;
+}
+
+.goal-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.goal-card {
+    padding: 28px 20px;
+    background: #ffffff0d;
+    border: 1px solid #ffffff25;
+    transition: .3s;
+}
+
+.goal-card:hover {
+    background: #ffffff1b;
+    transform: translateY(-6px);
+}
+
+.goal-card span {
+    color: var(--gold);
+    font-size: 29px;
+    font-weight: bold;
+}
+
+.goal-card h3 {
+    color: white;
+    margin: 12px 0;
+}
+
+.goal-card p {
+    color: #bdc9d8;
+    font-size: 13px;
+}
+
+/* =========================
+   GALLERY
+========================= */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: .4s;
+}
+
+.gallery img:hover {
+    transform: scale(1.04);
+}
+
+/* =========================
+   WELCOME
+========================= */
+
+.welcome {
+    background: linear-gradient(120deg, #071a33, #174d82);
+    color: white;
+    text-align: center;
+    padding: 85px 20px;
+}
+
+.welcome h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(25px, 4vw, 43px);
+    margin: 20px 0;
+    color: var(--lightgold);
+}
+
+.welcome p {
+    margin-bottom: 20px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: #041225;
+    color: white;
+    padding: 40px 8% 20px;
+    text-align: center;
+}
+
+footer h3 {
+    color: var(--lightgold);
+    margin: 10px;
+}
+
+footer p {
+    color: #aab8ca;
+    font-size: 12px;
+}
+
+footer .copyright {
+    border-top: 1px solid #ffffff20;
+    padding-top: 20px;
+    margin-top: 25px;
+}
+
+/* =========================
+   DETAILS VIEW
+========================= */
+
+#detailsPage {
+    display: none;
+    animation: appear .6s ease;
+}
+
+.details-hero {
+    background: linear-gradient(120deg, #071a33, #174d82);
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.details-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    color: var(--lightgold);
+}
+
+.details-hero p {
+    margin: 12px;
+}
+
+/* =========================
+   STUDENT SEARCH
+========================= */
+
+.search-section {
+    background: #edf1f6;
+    padding: 75px 20px;
+}
+
+.search-box {
+    background: white;
+    max-width: 550px;
+    margin: auto;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 10px 35px #071a3320;
+    text-align: center;
+}
+
+.search-box label {
+    display: block;
+    color: #b68a36;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 15px;
+    margin: 20px 0;
+    border: 1px solid #d5dce5;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+}
+
+.search-box input:focus {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 3px #d9ad5530;
+}
+
+.student-card {
+    margin-top: 25px;
+    background: #f7f5ef;
+    padding: 25px;
+    border-left: 4px solid var(--gold);
+    text-align: left;
+    border-radius: 5px;
+}
+
+.student-card h3 {
+    color: var(--navy);
+    margin-bottom: 12px;
+}
+
+.student-card p {
+    padding: 5px 0;
+    font-size: 14px;
+}
+
+/* =========================
+   PHOTO UPLOAD
+========================= */
+
+.upload-area {
+    background: #edf1f6;
+    padding: 35px;
+    text-align: center;
+    border-radius: 10px;
+    margin-top: 30px;
+}
+
+.upload-area input {
+    max-width: 100%;
+    margin: 15px;
+}
+
+.upload-preview {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.upload-preview img {
+    width: 120px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+/* =========================
+   ANIMATION
+========================= */
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media(max-width: 950px) {
+
+    .cards,
+    .goal-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    header {
+        justify-content: center;
+    }
+
+}
+
+@media(max-width: 650px) {
+
+    .topbar {
+        justify-content: center;
+        text-align: center;
+    }
+
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero {
+        min-height: 550px;
+        padding: 45px 7%;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero-label {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .statistics {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+    .section {
+        padding: 55px 6%;
+    }
+
+    .heading h2 {
+        font-size: 29px;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-photo img {
+        height: 280px;
+    }
+
+    .cards,
+    .goal-grid,
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery img {
+        height: 230px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .search-box {
+        padding: 22px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+
+<div class="topbar">
+    <span>📍 परशुराम नगरपालिका–१२, डडेल्धुरा</span>
+    <span>LEARNING TODAY, LEADING TOMORROW</span>
+</div>
+
+<!-- HEADER -->
+
+<header>
+
+    <div class="brand">
+
+        <div class="logo">SS</div>
+
+        <div>
+            <h2>SHREE SAILESWARI</h2>
+            <p>SECONDARY SCHOOL</p>
+        </div>
+
+    </div>
+
+    <nav>
+        <a href="#" onclick="showHome()">Home</a>
+        <a href="#about" onclick="showHome()">About</a>
+        <a href="#administration" onclick="showHome()">Leadership</a>
+        <a href="#goals" onclick="showHome()">Goals</a>
+        <a href="#" onclick="showDetails(); return false;">More Details ↗</a>
+    </nav>
+
+    <div class="creator">
+
+        <img id="creatorPhoto"
+             src="https://placehold.co/100x100/071a33/d9ad55?text=GN"
+             alt="Creator">
+
+        <small>CREATED BY</small>
+
+        <strong>Gautam Nath</strong>
+
+        <br>
+
+        <label style="font-size:10px;cursor:pointer;color:#b68a36;">
+            Change Photo
+            <input type="file"
+                   accept="image/*"
+                   hidden
+                   onchange="changeCreatorPhoto(event)">
+        </label>
+
+    </div>
+
+</header>
+
+
+<!-- =========================
+     HOME PAGE
+========================= -->
+
+<main id="homePage">
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <span class="hero-label">
+            ✦ WELCOME TO OUR EDUCATIONAL FAMILY ✦
+        </span>
+
+        <h1>
+            SHREE SAILESWARI
+            <span>SECONDARY SCHOOL</span>
+        </h1>
+
+        <p class="nepali">
+            श्री शैलेश्वरी माध्यमिक विद्यालय
+        </p>
+
+        <p class="hero-description">
+            Education is the foundation of a bright future.
+            We inspire young minds through knowledge,
+            discipline, creativity and excellence.
+        </p>
+
+        <div class="hero-buttons">
+
+            <button class="gold-btn"
+                    onclick="showDetails()">
+                EXPLORE OUR SCHOOL →
+            </button>
+
+            <a href="#about" class="outline-btn">
+                DISCOVER MORE
+            </a>
+
+        </div>
+
+        <div class="hero-bottom">
+            KNOWLEDGE • DISCIPLINE • EXCELLENCE
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- STATISTICS -->
+
+<section class="statistics">
+
+    <div class="stat">
+        <span>350+</span>
+        <p>TOTAL STUDENTS</p>
+    </div>
+
+    <div class="stat">
+        <span>1–10</span>
+        <p>GRADE LEVELS</p>
+    </div>
+
+    <div class="stat">
+        <span>100%</span>
+        <p>COMMITMENT</p>
+    </div>
+
+    <div class="stat">
+        <span>∞</span>
+        <p>FUTURE POSSIBILITIES</p>
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section class="section" id="about">
+
+    <div class="heading">
+
+        <span>WHO WE ARE</span>
+
+        <h2>About Our School</h2>
+
+        <div class="line"></div>
+
+    </div>
+
+    <div class="about-grid">
+
+        <div class="about-photo">
+
+            <img src="https://placehold.co/800x500/123d68/ffffff?text=School+Photo"
+                 id="mainSchoolPhoto"
+                 alt="School">
+
+        </div>
+
+        <div class="about-text">
+
+            <h2>
+                A Place Where
+                <span>Dreams Begin</span>
+            </h2>
+
+            <p>
+                Shree Saileswari Secondary School is located
+                in Parshuram Municipality-12, Dadeldhura,
+                Nepal.
+            </p>
+
+            <p>
+                Our school provides education from Grade 1
+                to Grade 10. We believe in quality education,
+                discipline, moral values, creativity and
+                overall development of students.
+            </p>
+
+            <p>
+                Our mission is to create a friendly learning
+                environment where every student can discover
+                their abilities and achieve their dreams.
+            </p>
+
+            <button class="gold-btn"
+                    onclick="showDetails()">
+                SEE MORE DETAILS →
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ADMINISTRATION -->
+
+<section class="section administration"
+         id="administration">
+
+    <div class="heading">
+
+        <span>OUR LEADERSHIP</span>
+
+        <h2>School Administration</h2>
+
+        <div class="line"></div>
+
+        <p>Leadership, guidance and cooperation.</p>
+
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="card-icon">♛</div>
+            <small>PRINCIPAL</small>
+            <h3>नरेश बहादुर विष्ट</h3>
+            <p>School Principal</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">✦</div>
+            <small>ASSISTANT PRINCIPAL</small>
+            <h3>वीरबहादुर ऐर</h3>
+            <p>Assistant Principal</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">✧</div>
+            <small>PTA PRESIDENT</small>
+            <h3>राना सर</h3>
+            <p>Parent Teacher Association</p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">◆</div>
+            <small>SMC CHAIRPERSON</small>
+            <h3>रामनाथ</h3>
+            <p>School Management Committee</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- GOALS -->
+
+<section class="section goals" id="goals">
+
+    <div class="heading">
+
+        <span>OUR VISION AND MISSION</span>
+
+        <h2>Our Goals & Objectives</h2>
+
+        <div class="line"></div>
+
+    </div>
+
+    <div class="goal-grid">
+
+        <div class="goal-card">
+            <span>01</span>
+            <h3>Quality Education</h3>
+            <p>Providing meaningful and quality education.</p>
+        </div>
+
+        <div class="goal-card">
+            <span>02</span>
+            <h3>Discipline</h3>
+            <p>Developing honesty, respect and good character.</p>
+        </div>
+
+        <div class="goal-card">
+            <span>03</span>
+            <h3>Creativity</h3>
+            <p>Encouraging innovative and critical thinking.</p>
+        </div>
+
+        <div class="goal-card">
+            <span>04</span>
+            <h3>Bright Future</h3>
+            <p>Preparing responsible and capable citizens.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- GALLERY PREVIEW -->
+
+<section class="section">
+
+    <div class="heading">
+
+        <span>OUR MEMORIES</span>
+
+        <h2>Life at Our School</h2>
+
+        <div class="line"></div>
+
+    </div>
+
+    <div class="gallery">
+
+        <img src="https://placehold.co/600x400/123d68/ffffff?text=School+1"
+             alt="School photograph">
+
+        <img src="https://placehold.co/600x400/174d82/ffffff?text=School+2"
+             alt="School photograph">
+
+        <img src="https://placehold.co/600x400/071a33/ffffff?text=School+3"
+             alt="School photograph">
+
+    </div>
+
+    <div style="text-align:center;margin-top:35px;">
+
+        <button class="gold-btn"
+                onclick="showDetails()">
+            SEE MORE DETAILS →
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- WELCOME -->
+
+<section class="welcome">
+
+    <span style="color:#f5d991;letter-spacing:3px;">
+        ✦ OUR SCHOOL • OUR PRIDE ✦
+    </span>
+
+    <h2>WELCOME TO OUR SCHOOL WEBSITE</h2>
+
+    <p>Learning Today, Leading Tomorrow.</p>
+
+    <button class="gold-btn"
+            onclick="showDetails()">
+        EXPLORE MORE
+    </button>
+
+</section>
+
+</main>
+
+
+<!-- =========================
+     SECOND VIEW / DETAILS
+========================= -->
+
+<div id="details
